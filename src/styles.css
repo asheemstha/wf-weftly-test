@@ -668,3 +668,8 @@ html.is-loading {
   opacity: 1 !important;
   transform: none !important;
 }
+
+/* repo-css: js-state - Weftly test: shown while a module loads */
+.is-loading-test {
+opacity: 0.5;
+}
