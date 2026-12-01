@@ -1,6 +1,6 @@
 {
   "mcpServers": {
-    "webflow": {
+    "webflow-weftly-test": {
       "type": "http",
       "url": "https://mcp.webflow.com/mcp"
     }

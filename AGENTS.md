@@ -1,4 +1,4 @@
-# <CLIENT> — Webflow custom code
+# Weftly Test — Webflow custom code
 
 Agent instructions for this repository. Codex, Cursor and similar tools read
 this file directly; Claude Code reads it through `CLAUDE.md`. It is the single
@@ -6,16 +6,16 @@ source of agent rules — edit this file, never a copy of it.
 
 ## Project facts
 
-Fill these in when the repo is created from the template (`pnpm new-project`).
+Filled in by Weftly on 2026-12-01.
 
-- Client / site: `<CLIENT>`
-- GitHub: `<ORG>/<REPO>`, default branch `master`
+- Client / site: `Weftly Test`
+- GitHub: `asheemstha/wf-weftly-test`, default branch `master`
 - Webflow site ID: `<SITE_ID>`
-- Webflow MCP server: `webflow-<SLUG>` (`.mcp.json`)
-- Staging site: `https://<SLUG>.webflow.io`
-- Staging bundles: `https://<ORG>.github.io/<REPO>/`
-- Production domain: `<DOMAIN or "not attached yet">`
-- Production release: `<RELEASE in the head snippet, or "none yet">`
+- Webflow MCP server: `webflow-weftly-test` (`.mcp.json`)
+- Staging site: `https://weftly-test.webflow.io`
+- Staging bundles: `https://asheemstha.github.io/wf-weftly-test/`
+- Production domain: `not attached yet`
+- Production release: `none yet`
 
 ## Who owns what
 
